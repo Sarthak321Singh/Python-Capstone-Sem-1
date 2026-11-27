@@ -1,0 +1,8 @@
+student_id,name,roll_number,course,semester,total_classes,present,absent,attendance_percentage,category
+DEMO001,Rahul Sharma,001,AI-ML,1,0,0,0,,N/A
+STU002,Aman Kumar,002,AI-ML,1,0,0,0,,N/A
+102,gundal,25,Btech,1,0,0,0,,N/A
+202,Sarthak,203,btech,1,0,0,0,,N/A
+401,Kami,2009,BCA,1,1,1,0,100.0,Excellent
+600,Manish,267,BCA,1,2,1,1,50.0,Critical
+125,Ray,256,Btech,1,0,0,0,,N/A
